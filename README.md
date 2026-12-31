@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dagim-tadesse.vercel.app"><img src="https://img.shields.io/badge/Portfolio-dagim--tadesse.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://dagimtadesse.pro.et"><img src="https://img.shields.io/badge/Portfolio-dagim--tadesse.pro.et-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/dagim-tadesse-ba6b30263/"><img src="https://img.shields.io/badge/LinkedIn-Dagim%20Tadesse-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Dagimtadesse25@gmail.com"><img src="https://img.shields.io/badge/Email-Dagimtadesse25%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
